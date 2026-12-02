@@ -56,6 +56,7 @@ payload and proof submission protocol.
 The proof and credentials that used in the test cases are in the `TEST` folder, with `1`,`2`,`3`, denoting each of the section.
 For reproducibility, the key pair that used for the issuer is also attached in the `TEST`.
 All material is for demonstration only!
+To test: The original file-based check also works by setting proof_file_path in VERIFIER/backend/testverifier.mjs and running that script.
 
 
 
