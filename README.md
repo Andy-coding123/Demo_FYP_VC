@@ -12,7 +12,7 @@ Verifible credential private repo
 
 ## Structure
 Only the `ISSUER/backend`,`USER`,`VERIFIER` is used for the demo purpose.
-The `HOLDER` is a selective disclosure script, which has already been integrated into the USER application.
+
 
 
 ## Desktop wallet
