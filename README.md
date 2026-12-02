@@ -53,7 +53,7 @@ payload and proof submission protocol.
 
 ## Test case
 
-The key pair that used in the test cases are in the `TEST` folder, with `1`,`2`,`3`, denoting each of the section.
+The proof and credentials that used in the test cases are in the `TEST` folder, with `1`,`2`,`3`, denoting each of the section.
 For reproducibility, the key pair that used for the issuer is also attached in the `TEST`.
 All material is for demonstration only!
 
