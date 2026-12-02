@@ -51,6 +51,11 @@ a password hash and any required disclosed attributes. Login still needs
 password verification and a session. QR integration needs an agreed request
 payload and proof submission protocol.
 
+## Test case
+
+The key pair that used in the test cases are in the `TEST` folder, with `1`,`2`,`3`, denoting each of the section.
+For reproducibility, the key pair that used for the issuer is also attached in the `TEST`.
+All material is for demonstration only!
 
 
 
