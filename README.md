@@ -10,6 +10,11 @@ Verifible credential private repo
     - `@digitalbazaar/bbs-2023-cryptosuite` 
     - `@digitalbazaar/bls12-381-multikey`
 
+## Structure
+Only the `ISSUER/backend`,`USER`,`VERIFIER` is used for the demo purpose.
+The `HOLDER` is a selective disclosure script, which has already been integrated into the USER application.
+
+
 ## Desktop wallet
 
 The Electron app automatically saves issued credentials to `wallet.json` in its
@@ -45,6 +50,7 @@ required, registration can reuse verification before saving a unique account,
 a password hash and any required disclosed attributes. Login still needs
 password verification and a session. QR integration needs an agreed request
 payload and proof submission protocol.
+
 
 
 
