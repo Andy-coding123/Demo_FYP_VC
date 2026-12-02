@@ -1,0 +1,62 @@
+.disclosure {
+    margin-top: 14px;
+    padding-top: 13px;
+    border-top: 1px solid #dce3ed;
+}
+
+.hint {
+    margin: 3px 0 8px;
+    font-size: 13px;
+}
+
+#disclosure-fields {
+    min-width: 0;
+    margin: 0 0 10px;
+    padding: 0;
+    border: 0;
+}
+
+.field-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 6px;
+}
+
+.field-option {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 4px 6px;
+    padding: 6px 7px;
+    border: 1px solid #dce3ed;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+.field-option input {
+    margin: 0;
+    accent-color: #285a97;
+}
+
+.field-option:has(input:checked) {
+    background: #e8effa;
+    border-color: #90afd8;
+}
+
+.field-state {
+    margin-left: auto;
+    color: #536278;
+    font-size: 11px;
+}
+
+.field-option:has(input:checked) .field-state {
+    color: #204c89;
+    font-weight: 600;
+}
+
+@media (max-width: 460px) {
+    .field-grid {
+        grid-template-columns: 1fr;
+    }
+}

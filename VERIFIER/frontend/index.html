@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Credential Verifier</title>
+    <link rel="stylesheet" href="./style.css">
+    <script src="./app.js" defer></script>
+</head>
+<body>
+    <header><div>Credential Verifier</div></header>
+    <main>
+        <h1>Verify a proof</h1>
+        <p class="intro">Choose the JSON proof exported from Wallet.</p>
+        <form id="proof-form">
+            <label for="proof-file">Derived proof file</label>
+            <input id="proof-file" type="file" accept=".json,application/json" required>
+            <button id="verify" type="submit" disabled>Verify proof</button>
+            <p id="status" role="status"></p>
+        </form>
+        <section id="results" aria-labelledby="results-title" hidden>
+            <h2 id="results-title">Verified disclosures</h2>
+            <dl>
+                <div><dt>Name</dt><dd data-attribute="name"></dd></div>
+                <div><dt>Gender</dt><dd data-attribute="gender"></dd></div>
+                <div><dt>Age</dt><dd data-attribute="age"></dd></div>
+                <div><dt>Identification number</dt><dd data-attribute="sid"></dd></div>
+            </dl>
+        </section>
+    </main>
+</body>
+</html>

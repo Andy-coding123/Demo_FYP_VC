@@ -1,0 +1,171 @@
+* {
+    box-sizing: border-box;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+body {
+    margin: 0;
+    background: #f3f5f8;
+    color: #202b3c;
+    font: 15px/1.5 "Segoe UI", Arial, sans-serif;
+}
+
+.app-header {
+    background: #fff;
+    border-bottom: 1px solid #dce3ed;
+}
+
+.header-inner,
+#app {
+    max-width: 1024px;
+    margin: 0 auto;
+    padding-inline: clamp(18px, 5vw, 48px);
+}
+
+.header-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    min-height: 64px;
+}
+
+h1, h2, h3 {
+    margin: 0;
+    font-weight: 650;
+    line-height: 1.25;
+}
+
+h1 {
+    font-size: 18px;
+}
+
+h2 {
+    font-size: 28px;
+    margin-bottom: 12px;
+}
+
+h3 {
+    font-size: 16px;
+}
+
+#navigation,
+.actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+#navigation button,
+button.quiet {
+    border-color: transparent;
+    background: transparent;
+}
+
+#navigation button[aria-current="page"] {
+    background: #e8effa;
+    color: #204c89;
+}
+
+#app {
+    padding-block: 28px 32px;
+}
+
+.panel {
+    background: #fff;
+    border: 1px solid #dce3ed;
+    border-radius: 8px;
+}
+
+.intro,
+.hint,
+.issuer,
+.empty-wallet p {
+    color: #536278;
+}
+
+.intro {
+    margin: 0 0 20px;
+}
+
+.wallet-layout {
+    display: grid;
+    grid-template-columns: minmax(150px, 190px) minmax(0, 1fr);
+    gap: 18px;
+}
+
+.empty-wallet {
+    max-width: 440px;
+    padding: 22px;
+}
+
+.credential-list {
+    list-style: none;
+    margin: 10px 0 0;
+    padding: 0;
+}
+
+.credential-list li + li {
+    margin-top: 6px;
+}
+
+.credential-list button {
+    width: 100%;
+    text-align: left;
+}
+
+.credential-list span {
+    display: block;
+    color: #536278;
+    font-size: 12px;
+    font-weight: 400;
+}
+
+.credential-list button[aria-pressed="true"] {
+    background: #e8effa;
+    border-color: #90afd8;
+}
+
+.credential-panel {
+    padding: 16px 18px;
+}
+
+.detail-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+.issuer {
+    margin: 2px 0 12px;
+    font-size: 13px;
+    overflow-wrap: anywhere;
+}
+
+.credential-details {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 9px 12px;
+    margin: 0;
+}
+
+dt {
+    color: #536278;
+    font-size: 13px;
+}
+
+dd {
+    margin: 1px 0 0;
+    overflow-wrap: anywhere;
+}
+
+@media (max-width: 620px) {
+    .wallet-layout {
+        grid-template-columns: 1fr;
+    }
+}

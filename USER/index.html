@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Credential App</title>
+    <link rel="stylesheet" href="./src/css/main.css">
+    <link rel="stylesheet" href="./src/css/form.css">
+    <link rel="stylesheet" href="./src/css/proof.css">
+</head>
+<body>
+    <header class="app-header">
+        <div class="header-inner">
+            <h1>Credential App</h1>
+            <nav id="navigation" aria-label="Main navigation">
+                <button id="apply-tab" type="button" aria-current="page">Apply</button>
+                <button id="wallet-tab" type="button">Wallet</button>
+            </nav>
+        </div>
+    </header>
+
+    <main id="app">
+        <section id="apply-view" aria-labelledby="apply-title">
+            <h2 id="apply-title">Apply for a credential</h2>
+            <p class="intro">Use a fictional identity registered with the issuer.</p>
+            <form id="application-form" class="panel application-form">
+                <label for="idnumber">Identification number</label>
+                <input id="idnumber" name="idnumber" type="text" required>
+                <label for="holder-name">Name</label>
+                <input id="holder-name" name="name" type="text" required>
+                <div class="actions">
+                    <button class="primary" type="submit">Apply</button>
+                    <button id="view-credential" type="button" hidden>View credential</button>
+                </div>
+                <p id="application-status" class="status" role="status"></p>
+            </form>
+        </section>
+
+        <section id="wallet-view" aria-labelledby="wallet-title" hidden>
+            <div class="detail-header">
+                <h2 id="wallet-title">Wallet</h2>
+                <button id="import-credential" type="button">Import credential</button>
+            </div>
+            <p id="wallet-status" class="status" role="status"></p>
+            <div id="empty-wallet" class="panel empty-wallet" hidden>
+                <h3>No credentials yet</h3>
+                <p>Issued credentials will appear here.</p>
+                <button id="empty-apply" type="button">Apply for a credential</button>
+            </div>
+            <div id="wallet-layout" class="wallet-layout" hidden>
+                <section aria-labelledby="stored-title">
+                    <h3 id="stored-title">Stored credentials</h3>
+                    <ul id="credential-list" class="credential-list"></ul>
+                </section>
+                <section id="credential-panel" class="panel credential-panel" aria-labelledby="details-title" hidden>
+                    <div class="detail-header">
+                        <h3 id="details-title">Credential details</h3>
+                        <div class="actions">
+                            <button id="export-credential" type="button">Export full credential</button>
+                            <button id="delete-credential" class="quiet danger" type="button">Delete</button>
+                        </div>
+                    </div>
+                    <p id="credential-issuer" class="issuer"></p>
+                    <dl id="credential-details" class="credential-details"></dl>
+
+                    <div class="disclosure">
+                        <h3 id="disclosure-title">Selective disclosure</h3>
+                        <p class="hint">Choose the attributes to include in the proof.</p>
+                        <fieldset id="disclosure-fields" aria-labelledby="disclosure-title">
+                            <div id="field-list" class="field-grid"></div>
+                        </fieldset>
+                        <div class="actions">
+                            <button id="generate-proof" class="primary" type="button">Generate proof</button>
+                            <button id="export-proof" type="button" disabled>Export proof</button>
+                        </div>
+                        <p id="proof-status" class="status" role="status"></p>
+                    </div>
+                </section>
+            </div>
+        </section>
+    </main>
+
+    <dialog id="delete-dialog" aria-labelledby="delete-title">
+        <form method="dialog">
+            <h3 id="delete-title">Delete this credential?</h3>
+            <p>This removes the credential from this wallet.</p>
+            <div class="actions">
+                <button value="cancel" autofocus>Cancel</button>
+                <button class="delete-confirm" value="delete">Delete credential</button>
+            </div>
+        </form>
+    </dialog>
+    <script type="module" src="./src/main.mjs"></script>
+</body>
+</html>
