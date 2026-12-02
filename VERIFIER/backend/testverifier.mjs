@@ -3,7 +3,7 @@ import { readFile } from 'node:fs/promises';
 import {documentLoader} from './documentLoader.mjs';
 
 
-const proof_file_path = './Derived_proof_age.json';
+const proof_file_path = './proof_modified.json';
 async function main() {
   try {
     // Load your derived credential JSON

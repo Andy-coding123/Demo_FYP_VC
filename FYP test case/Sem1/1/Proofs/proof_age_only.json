@@ -1,0 +1,29 @@
+{
+    "@context": [
+        "https://www.w3.org/2018/credentials/v1",
+        {
+            "name": "https://example.edu/terms/name",
+            "gender": "https://example.edu/terms/gender",
+            "age": "https://example.edu/terms/age",
+            "sid": "https://example.edu/terms/sid",
+            "FYPCredential": "https://example.edu/terms/FYPCredential"
+        },
+        "https://w3id.org/security/data-integrity/v2"
+    ],
+    "type": [
+        "VerifiableCredential",
+        "FYPCredential"
+    ],
+    "issuanceDate": "2026-10-25T01:00:00Z",
+    "issuer": "http://localhost:3000/controller",
+    "credentialSubject": {
+        "age": 30
+    },
+    "proof": {
+        "type": "DataIntegrityProof",
+        "verificationMethod": "http://localhost:3000/public-key",
+        "cryptosuite": "bbs-2023",
+        "proofPurpose": "assertionMethod",
+        "proofValue": "u2V0DhVkBcIgR1lpKh8BH3m6Ey3333MTf6ZrZLPBFPCkqQgC8VIDYdMXg338Yb6Ki-2n5bIDpZ4yzMbF0Izwze9Qu8yKirZVKM6SEPea4MR60SwB0nG5g3ZyyD9GEQwkeYA1L777N1I1rIVHWpP8bnpcJPVu_CRDpLS0zEr6FJDYiO39Rqi2rHn4Z5VTqJwQ0RLparJd4zRP4nk3nN_zI1tx5kFpDMuxmqwC2w9mGDGtmXJjXiPQ-Cq0u1-ViNGF1YIWeNF7Ca4bLTorxIyfBI7CnvYi7pvlriDhTq2uK7cI_XxLfksX1hmSz0D8hUsofIJNe3NiucGFGpYGtgOy6e8gpyyeMoToHq0SWc0_f9mCZhEb6-9fQDC66MN6PHZof6b7XhyNcZoBpWT63l0JuNokAJklaRHQ0pQmqOaBngwwZB1ODweCFYpufcWHPJtgYD_j6v6mKbgVd_0jmiO-HUvEUWuEoYwbWwuQspi7kO8MT1_g15J8hogABAQCEAQIEBYIABEA"
+    }
+}

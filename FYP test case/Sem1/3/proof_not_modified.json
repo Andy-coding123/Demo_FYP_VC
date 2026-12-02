@@ -1,0 +1,31 @@
+{
+    "@context": [
+        "https://www.w3.org/2018/credentials/v1",
+        {
+            "name": "https://example.edu/terms/name",
+            "gender": "https://example.edu/terms/gender",
+            "age": "https://example.edu/terms/age",
+            "sid": "https://example.edu/terms/sid",
+            "FYPCredential": "https://example.edu/terms/FYPCredential"
+        },
+        "https://w3id.org/security/data-integrity/v2"
+    ],
+    "type": [
+        "VerifiableCredential",
+        "FYPCredential"
+    ],
+    "issuanceDate": "2026-10-25T01:00:00Z",
+    "issuer": "http://localhost:3000/controller",
+    "credentialSubject": {
+        "name": "FYP test",
+        "gender": "Male",
+        "age": 30
+    },
+    "proof": {
+        "type": "DataIntegrityProof",
+        "verificationMethod": "http://localhost:3000/public-key",
+        "cryptosuite": "bbs-2023",
+        "proofPurpose": "assertionMethod",
+        "proofValue": "u2V0DhVkBMKEnncv5YFJr8NbTTcUnxd7UVDFMppZj9bo76_vxMFiCelOu9T-KmG03YPptc06pjLKLgqmIv53F544BGIqON78rTtvzzpB__TcyzH_8pFHzpt7olN_UrVeCv3WK15AqupQVvTvB0-4plrnP7EIi0C9j4Q6kgRJ1rSzrzebvu2WjjyDQypN-PDkubNr4Sb9X8Td8bA-ieYWrpqbBquYsfsc7ReYwNQ2SRogKtU7adPvlEYGPTDFJk3Y6bJrYtenSQkjbVxmyc6EC1r56xUhCXPAhMcMNrTXNJvempgrBc2E4Tw8u5kSlJzPuWT9C5f9Yo3DFqokFAoKLyJ9shMBTXA5i_fes0kNDFU_PIkHpcbnaMsDteZe7qXjIw6H34FoZ9sJcMBtG1pAHPMYjv2JEjOOiAAEBAIQDBAYHhAABAgRA"
+    }
+}
